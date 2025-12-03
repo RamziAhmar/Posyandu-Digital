@@ -1,0 +1,111 @@
+object DM: TDM
+  OldCreateOrder = False
+  Height = 359
+  Width = 613
+  object FDConnection: TFDConnection
+    Params.Strings = (
+      'User_Name=root'
+      'Server=localhost'
+      'Database=smrsp_db'
+      'DriverID=MySQL')
+    Connected = True
+    Left = 304
+    Top = 248
+  end
+  object QBalita: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT'
+      'id_balita, '
+      'nama,'
+      
+        'PERIOD_DIFF(DATE_FORMAT(NOW(), '#39'%Y%m'#39'), DATE_FORMAT(tanggal_lahi' +
+        'r, '#39'%Y%m'#39')) as umur,'
+      'tanggal_lahir,'
+      'jenis_kelamin,'
+      'nama_ibu,'
+      'created_at,'
+      'updated_at'
+      'FROM balita')
+    Left = 56
+    Top = 73
+  end
+  object QBalitaAction: TFDQuery
+    Active = True
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT * FROM balita')
+    Left = 56
+    Top = 129
+  end
+  object QBalitaPengukuran: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT '
+      'id_user,'
+      'tanggal_ukur,'
+      'umur_bulan,'
+      'bb_kg,'
+      'tb_cm,'
+      'lila_cm,'
+      'status_stunting,'
+      'created_at,'
+      'updated_at'
+      ' FROM pengukuran WHERE id_balita = :id_balita')
+    Left = 472
+    Top = 64
+    ParamData = <
+      item
+        Name = 'ID_BALITA'
+        ParamType = ptInput
+      end>
+  end
+  object QUkur: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'INSERT INTO '
+      'pengukuran '
+      
+        '(id_balita, id_user, tanggal_ukur, umur_bulan, bb_kg, tb_cm, lil' +
+        'a_cm, status_stunting) '
+      'VALUES '
+      
+        '(:id_balita, :id_user, :tanggal_ukur, :umur_bulan, :bb_kg, :tb_c' +
+        'm, :lila_cm, :status_stunting)')
+    Left = 472
+    Top = 136
+    ParamData = <
+      item
+        Name = 'ID_BALITA'
+        ParamType = ptInput
+      end
+      item
+        Name = 'ID_USER'
+        ParamType = ptInput
+      end
+      item
+        Name = 'TANGGAL_UKUR'
+        ParamType = ptInput
+      end
+      item
+        Name = 'UMUR_BULAN'
+        ParamType = ptInput
+      end
+      item
+        Name = 'BB_KG'
+        ParamType = ptInput
+      end
+      item
+        Name = 'TB_CM'
+        ParamType = ptInput
+      end
+      item
+        Name = 'LILA_CM'
+        ParamType = ptInput
+      end
+      item
+        Name = 'STATUS_STUNTING'
+        ParamType = ptInput
+      end>
+  end
+end
