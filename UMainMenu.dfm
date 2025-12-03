@@ -56,6 +56,7 @@ object FMainMenu: TFMainMenu
       BiDiMode = bdLeftToRight
       Caption = 'Laporan'
       ParentBiDiMode = False
+      OnClick = SbLaporanClick
     end
     object SbUser: TSpeedButton
       Left = 40

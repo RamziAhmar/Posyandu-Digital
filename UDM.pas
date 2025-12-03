@@ -17,6 +17,7 @@ type
     QBalitaAction: TFDQuery;
     QBalitaPengukuran: TFDQuery;
     QUkur: TFDQuery;
+    QLaporan: TFDQuery;
   private
     { Private declarations }
   public

@@ -7,7 +7,8 @@ uses
   UDM in 'UDM.pas' {DM: TDataModule},
   UBalitaForm in 'UBalitaForm.pas' {FBalitaForm},
   UBalitaDetail in 'UBalitaDetail.pas' {FBalitaDetail},
-  UBalitaUkur in 'UBalitaUkur.pas' {FBalitaUkur};
+  UBalitaUkur in 'UBalitaUkur.pas' {FBalitaUkur},
+  ULaporan in 'ULaporan.pas' {FLaporan};
 
 {$R *.res}
 
@@ -20,5 +21,6 @@ begin
   Application.CreateForm(TFBalitaForm, FBalitaForm);
   Application.CreateForm(TFBalitaDetail, FBalitaDetail);
   Application.CreateForm(TFBalitaUkur, FBalitaUkur);
+  Application.CreateForm(TFLaporan, FLaporan);
   Application.Run;
 end.

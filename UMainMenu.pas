@@ -16,6 +16,7 @@ type
     BbKeluar: TBitBtn;
     procedure BbKeluarClick(Sender: TObject);
     procedure SbBalitaClick(Sender: TObject);
+    procedure SbLaporanClick(Sender: TObject);
   private
     { Private declarations }
   public
@@ -29,7 +30,7 @@ implementation
 
 {$R *.dfm}
 
-uses UBalita;
+uses UBalita, ULaporan;
 
 procedure TFMainMenu.BbKeluarClick(Sender: TObject);
 begin
@@ -39,6 +40,11 @@ end;
 procedure TFMainMenu.SbBalitaClick(Sender: TObject);
 begin
   FBalita.ShowModal;
+end;
+
+procedure TFMainMenu.SbLaporanClick(Sender: TObject);
+begin
+  FLaporan.ShowModal;
 end;
 
 end.

@@ -108,4 +108,9 @@ object DM: TDM
         ParamType = ptInput
       end>
   end
+  object QLaporan: TFDQuery
+    Connection = FDConnection
+    Left = 192
+    Top = 248
+  end
 end
