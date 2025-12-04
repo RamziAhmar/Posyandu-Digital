@@ -61,7 +61,7 @@ object FLaporan: TFLaporan
       Margins.Right = 10
       Margins.Bottom = 5
       Align = alRight
-      Caption = 'Simpan'
+      Caption = 'Buat'
       Default = True
       Glyph.Data = {
         DE010000424DDE01000000000000760000002800000024000000120000000100
@@ -82,6 +82,7 @@ object FLaporan: TFLaporan
         0000}
       NumGlyphs = 2
       TabOrder = 0
+      OnClick = BbOkClick
     end
     object BbBatal: TBitBtn
       AlignWithMargins = True
@@ -106,6 +107,8 @@ object FLaporan: TFLaporan
     Height = 25
     Date = 45994.000000000000000000
     Time = 0.659736817127850400
+    DoubleBuffered = False
+    ParentDoubleBuffered = False
     ParentShowHint = False
     ShowHint = False
     TabOrder = 2
@@ -127,5 +130,326 @@ object FLaporan: TFLaporan
     Caption = 'Bulan Ini'
     TabOrder = 4
     OnClick = CbBulanIniClick
+  end
+  object FrLaporan: TfrxReport
+    Version = '6.4.9'
+    DataSet = FrDSPengunjung
+    DataSetName = 'LapPengunjung'
+    DotMatrixReport = False
+    IniFile = '\Software\Fast Reports'
+    PreviewOptions.Buttons = [pbPrint, pbLoad, pbSave, pbExport, pbZoom, pbFind, pbOutline, pbPageSetup, pbTools, pbEdit, pbNavigator, pbExportQuick, pbCopy, pbSelection]
+    PreviewOptions.Zoom = 1.000000000000000000
+    PrintOptions.Printer = 'Default'
+    PrintOptions.PrintOnSheet = 0
+    ReportOptions.CreateDate = 45995.337847812500000000
+    ReportOptions.LastChange = 45995.574694421300000000
+    ScriptLanguage = 'PascalScript'
+    ScriptText.Strings = (
+      'begin'
+      ''
+      'end.')
+    Left = 288
+    Top = 104
+    Datasets = <
+      item
+        DataSet = FrDsLakiLaki
+        DataSetName = 'FrDsLakiLaki'
+      end
+      item
+        DataSet = FrDsPerempuan
+        DataSetName = 'FrDsPerempuan'
+      end
+      item
+        DataSet = FrDSStunting
+        DataSetName = 'FrDsStunting'
+      end
+      item
+        DataSet = FrDSTidakStunting
+        DataSetName = 'FrDsTidakStunting'
+      end
+      item
+        DataSet = FrDSPengunjung
+        DataSetName = 'LapPengunjung'
+      end
+      item
+        DataSet = FrDSTotalBalita
+        DataSetName = 'TotalBalita'
+      end>
+    Variables = <
+      item
+        Name = ' Laporan'
+        Value = Null
+      end
+      item
+        Name = 'PeriodeAwal'
+        Value = Null
+      end
+      item
+        Name = 'PeriodeAkhir'
+        Value = Null
+      end>
+    Style = <>
+    object Data: TfrxDataPage
+      Height = 1000.000000000000000000
+      Width = 1000.000000000000000000
+    end
+    object Page1: TfrxReportPage
+      PaperWidth = 215.900000000000000000
+      PaperHeight = 279.400000000000000000
+      PaperSize = 1
+      LeftMargin = 10.000000000000000000
+      RightMargin = 10.000000000000000000
+      TopMargin = 10.000000000000000000
+      BottomMargin = 10.000000000000000000
+      Frame.Typ = []
+      MirrorMode = []
+      object Header1: TfrxHeader
+        FillType = ftBrush
+        Frame.Typ = []
+        Height = 117.165430000000000000
+        Top = 18.897650000000000000
+        Width = 740.409927000000000000
+        object Memo1: TfrxMemoView
+          Align = baCenter
+          AllowVectorExport = True
+          Left = 147.212693500000000000
+          Top = 18.897650000000000000
+          Width = 445.984540000000000000
+          Height = 49.133890000000000000
+          Font.Charset = ANSI_CHARSET
+          Font.Color = clBlack
+          Font.Height = -29
+          Font.Name = 'Times New Roman'
+          Font.Style = []
+          Frame.Typ = []
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Laporan Kegiatan Posyandu')
+          ParentFont = False
+        end
+        object Memo2: TfrxMemoView
+          AllowVectorExport = True
+          Left = 3.779530000000000000
+          Top = 94.488250000000000000
+          Width = 419.527830000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Periode Tanggal : [<Periode>]')
+          Formats = <
+            item
+            end
+            item
+            end>
+        end
+      end
+      object MasterData1: TfrxMasterData
+        FillType = ftBrush
+        Frame.Typ = []
+        Height = 215.433210000000000000
+        Top = 158.740260000000000000
+        Width = 740.409927000000000000
+        DataSet = FrDSTotalBalita
+        DataSetName = 'TotalBalita'
+        RowCount = 0
+        object TotalBalitaTotalBalita: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 18.897650000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataField = 'COUNT(*)'
+          DataSet = FrDSTotalBalita
+          DataSetName = 'TotalBalita'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[TotalBalita."COUNT(*)"]')
+        end
+        object Memo3: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 18.897650000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Balita Terdaftar Hari ini')
+        end
+        object Memo4: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 49.133890000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Pengunjung periode ini')
+        end
+        object LapPengunjungLapPengunjung: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 49.133890000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataSet = FrDSPengunjung
+          DataSetName = 'LapPengunjung'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[LapPengunjung."COUNT(*)"]  Balita diukur')
+        end
+        object Memo5: TfrxMemoView
+          AllowVectorExport = True
+          Left = 517.795610000000000000
+          Top = 18.897650000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Dibuat Oleh : User 1')
+        end
+        object Memo6: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 79.370130000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Balita Stunting')
+        end
+        object Memo7: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 109.606370000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Balita Tidak Stunting')
+        end
+        object FrDsStuntingFrDsStunting: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 79.370130000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataSet = FrDSStunting
+          DataSetName = 'FrDsStunting'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[FrDsStunting."COUNT(*)"]')
+        end
+        object FrDsTidakStuntingFrDsTidakStunting: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 109.606370000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataSet = FrDSTidakStunting
+          DataSetName = 'FrDsTidakStunting'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[FrDsTidakStunting."COUNT(*)"]')
+        end
+        object Memo8: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 143.622140000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Laki-laki')
+        end
+        object FrDsLakiLakiFrDsLakiLaki: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 143.622140000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataSet = FrDsLakiLaki
+          DataSetName = 'FrDsLakiLaki'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[FrDsLakiLaki."COUNT(*)"]')
+        end
+        object Memo9: TfrxMemoView
+          AllowVectorExport = True
+          Left = 30.236240000000000000
+          Top = 177.637910000000000000
+          Width = 154.960730000000000000
+          Height = 18.897650000000000000
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Perempuan')
+        end
+        object FrDsPerempuanFrDsPerempuan: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 211.653680000000000000
+          Top = 177.637910000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataSet = FrDsPerempuan
+          DataSetName = 'FrDsPerempuan'
+          Frame.Typ = []
+          Memo.UTF8W = (
+            '[FrDsPerempuan."COUNT(*)"]')
+        end
+      end
+    end
+  end
+  object FrDSPengunjung: TfrxDBDataset
+    UserName = 'LapPengunjung'
+    CloseDataSource = False
+    DataSet = DM.QLapPengunjungTotal
+    BCDToCurrency = False
+    Left = 296
+    Top = 184
+  end
+  object FrDSTotalBalita: TfrxDBDataset
+    UserName = 'TotalBalita'
+    CloseDataSource = False
+    DataSet = DM.QLapBalitaTotal
+    BCDToCurrency = False
+    Left = 216
+    Top = 104
+  end
+  object FrDSStunting: TfrxDBDataset
+    UserName = 'FrDsStunting'
+    CloseDataSource = False
+    DataSet = DM.QStunting
+    BCDToCurrency = False
+    Left = 296
+    Top = 256
+  end
+  object FrDSTidakStunting: TfrxDBDataset
+    UserName = 'FrDsTidakStunting'
+    CloseDataSource = False
+    DataSet = DM.QTidakStunting
+    BCDToCurrency = False
+    Left = 192
+    Top = 264
+  end
+  object FrDsLakiLaki: TfrxDBDataset
+    UserName = 'FrDsLakiLaki'
+    CloseDataSource = False
+    DataSet = DM.QLakiLaki
+    BCDToCurrency = False
+    Left = 56
+    Top = 280
+  end
+  object FrDsPerempuan: TfrxDBDataset
+    UserName = 'FrDsPerempuan'
+    CloseDataSource = False
+    DataSet = DM.QPerempuan
+    BCDToCurrency = False
+    Left = 48
+    Top = 224
   end
 end

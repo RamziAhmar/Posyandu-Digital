@@ -50,7 +50,6 @@ object FBalitaDetail: TFBalitaDetail
     Height = 32
     Align = alTop
     TabOrder = 2
-    ExplicitTop = 265
     object Label1: TLabel
       Left = 11
       Top = 6
@@ -154,7 +153,6 @@ object FBalitaDetail: TFBalitaDetail
     Font.Style = [fsBold]
     ParentFont = False
     TabOrder = 4
-    ExplicitTop = 155
   end
   object DSPengukuran: TDataSource
     DataSet = DM.QBalitaPengukuran

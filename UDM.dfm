@@ -31,7 +31,6 @@ object DM: TDM
     Top = 73
   end
   object QBalitaAction: TFDQuery
-    Active = True
     Connection = FDConnection
     SQL.Strings = (
       'SELECT * FROM balita')
@@ -108,9 +107,112 @@ object DM: TDM
         ParamType = ptInput
       end>
   end
-  object QLaporan: TFDQuery
+  object QLapPengunjungTotal: TFDQuery
     Connection = FDConnection
+    SQL.Strings = (
+      'SELECT COUNT(*) '
+      'FROM pengukuran '
+      'WHERE tanggal_ukur >= :awal '
+      'AND tanggal_ukur <= :akhir')
     Left = 192
     Top = 248
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
+  end
+  object QLapBalitaTotal: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT COUNT(*) FROM balita')
+    Left = 432
+    Top = 248
+  end
+  object QStunting: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT COUNT(*) '
+      'FROM pengukuran '
+      'WHERE tanggal_ukur >= :awal '
+      'AND tanggal_ukur <= :akhir '
+      'AND status_stunting = 1')
+    Left = 368
+    Top = 304
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
+  end
+  object QLakiLaki: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT'#10' COUNT(*) '
+      'FROM'#10' pengukuran p '
+      #10'INNER JOIN'#10' balita b ON p.id_balita = b.id_balita'#10
+      'WHERE'#10' jenis_kelamin = '#39'L'#39
+      'AND tanggal_ukur >= :awal'
+      'AND tanggal_ukur <= :akhir;')
+    Left = 248
+    Top = 304
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
+  end
+  object QPerempuan: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT'#10' COUNT(*) '
+      'FROM'#10' pengukuran p '
+      #10'INNER JOIN'#10' balita b ON p.id_balita = b.id_balita'#10
+      'WHERE'#10' jenis_kelamin = '#39'P'#39
+      'AND tanggal_ukur >= :awal'
+      'AND tanggal_ukur <= :akhir;')
+    Left = 472
+    Top = 304
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
+  end
+  object QTidakStunting: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT COUNT(*) '
+      'FROM pengukuran '
+      'WHERE tanggal_ukur >= :awal '
+      'AND tanggal_ukur <= :akhir '
+      'AND status_stunting = 0')
+    Left = 184
+    Top = 304
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
   end
 end

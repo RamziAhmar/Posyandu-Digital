@@ -17,7 +17,12 @@ type
     QBalitaAction: TFDQuery;
     QBalitaPengukuran: TFDQuery;
     QUkur: TFDQuery;
-    QLaporan: TFDQuery;
+    QLapPengunjungTotal: TFDQuery;
+    QLapBalitaTotal: TFDQuery;
+    QStunting: TFDQuery;
+    QLakiLaki: TFDQuery;
+    QPerempuan: TFDQuery;
+    QTidakStunting: TFDQuery;
   private
     { Private declarations }
   public
