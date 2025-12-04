@@ -142,7 +142,7 @@ object FLaporan: TFLaporan
     PrintOptions.Printer = 'Default'
     PrintOptions.PrintOnSheet = 0
     ReportOptions.CreateDate = 45995.337847812500000000
-    ReportOptions.LastChange = 45995.574694421300000000
+    ReportOptions.LastChange = 45995.694334409700000000
     ScriptLanguage = 'PascalScript'
     ScriptText.Strings = (
       'begin'
@@ -151,6 +151,10 @@ object FLaporan: TFLaporan
     Left = 288
     Top = 104
     Datasets = <
+      item
+        DataSet = FrDSChartStunting
+        DataSetName = 'FrDSChartStunting'
+      end
       item
         DataSet = FrDsLakiLaki
         DataSetName = 'FrDsLakiLaki'
@@ -441,8 +445,8 @@ object FLaporan: TFLaporan
     CloseDataSource = False
     DataSet = DM.QLakiLaki
     BCDToCurrency = False
-    Left = 56
-    Top = 280
+    Left = 8
+    Top = 128
   end
   object FrDsPerempuan: TfrxDBDataset
     UserName = 'FrDsPerempuan'
@@ -451,5 +455,13 @@ object FLaporan: TFLaporan
     BCDToCurrency = False
     Left = 48
     Top = 224
+  end
+  object FrDSChartStunting: TfrxDBDataset
+    UserName = 'FrDSChartStunting'
+    CloseDataSource = False
+    DataSet = DM.QChartStunting
+    BCDToCurrency = False
+    Left = 32
+    Top = 184
   end
 end

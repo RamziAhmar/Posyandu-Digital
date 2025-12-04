@@ -5,7 +5,7 @@ interface
 uses
   Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
   Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.ComCtrls, Vcl.Buttons,
-  Vcl.ExtCtrls, frxClass, frxDBSet;
+  Vcl.ExtCtrls, frxClass, frxDBSet, System.DateUtils, frxChart;
 
 type
   TFLaporan = class(TForm)
@@ -25,6 +25,7 @@ type
     FrDSTidakStunting: TfrxDBDataset;
     FrDsLakiLaki: TfrxDBDataset;
     FrDsPerempuan: TfrxDBDataset;
+    FrDSChartStunting: TfrxDBDataset;
     procedure CbBulanIniClick(Sender: TObject);
     procedure BbOkClick(Sender: TObject);
   private
@@ -80,9 +81,31 @@ begin
   else
     begin
       Periode := FormatDateTime('mmmm-yyyy', Now);
+
       DM.QLapPengunjungTotal.Close;
-      DM.QLapPengunjungTotal.SQL.Text := 'SELECT COUNT(*) FROM pengukuran WHERE YEAR(tanggal_ukur) = YEAR(CURDATE()) AND MONTH(tanggal_ukur) = MONTH(CURDATE());';
+      DM.QLapPengunjungTotal.ParamByName('awal').AsDate := StartOfTheMonth(Now);
+      DM.QLapPengunjungTotal.ParamByName('akhir').AsDate := Now;
       DM.QLapPengunjungTotal.Open;
+
+      DM.QStunting.Close;
+      DM.QStunting.ParamByName('awal').AsDate := StartOfTheMonth(Now);
+      DM.QStunting.ParamByName('akhir').AsDate := Now;
+      DM.QStunting.Open;
+
+      DM.QTidakStunting.Close;
+      DM.QTidakStunting.ParamByName('awal').AsDate := StartOfTheMonth(Now);
+      DM.QTidakStunting.ParamByName('akhir').AsDate := Now;
+      DM.QTidakStunting.Open;
+
+      DM.QLakiLaki.Close;
+      DM.QLakiLaki.ParamByName('awal').AsDate := StartOfTheMonth(Now);
+      DM.QLakiLaki.ParamByName('akhir').AsDate := Now;
+      DM.QLakiLaki.Open;
+
+      DM.QPerempuan.Close;
+      DM.QPerempuan.ParamByName('awal').AsDate := Now;
+      DM.QPerempuan.ParamByName('akhir').AsDate := Now;
+      DM.QPerempuan.Open;
     end;
 
 

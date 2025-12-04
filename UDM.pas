@@ -23,6 +23,7 @@ type
     QLakiLaki: TFDQuery;
     QPerempuan: TFDQuery;
     QTidakStunting: TFDQuery;
+    QChartStunting: TFDQuery;
   private
     { Private declarations }
   public

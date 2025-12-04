@@ -162,7 +162,7 @@ object DM: TDM
       'WHERE'#10' jenis_kelamin = '#39'L'#39
       'AND tanggal_ukur >= :awal'
       'AND tanggal_ukur <= :akhir;')
-    Left = 248
+    Left = 272
     Top = 304
     ParamData = <
       item
@@ -209,6 +209,31 @@ object DM: TDM
       item
         Name = 'AWAL'
         ParamType = ptInput
+      end
+      item
+        Name = 'AKHIR'
+        ParamType = ptInput
+      end>
+  end
+  object QChartStunting: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT '
+      '  CASE '
+      '    WHEN status_stunting = 1 THEN '#39'Stunting'#39
+      '    ELSE '#39'Tidak Stunting'#39
+      '  END AS kategori,'
+      '  COUNT(*) AS total'
+      'FROM pengukuran'
+      'WHERE tanggal_ukur BETWEEN :awal AND :akhir'
+      'GROUP BY kategori;')
+    Left = 88
+    Top = 272
+    ParamData = <
+      item
+        Name = 'AWAL'
+        ParamType = ptInput
+        Value = Null
       end
       item
         Name = 'AKHIR'
