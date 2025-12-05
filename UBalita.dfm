@@ -6,7 +6,7 @@ object FBalita: TFBalita
   Caption = 'Daftar Balita Posyandu Digital ABC'
   ClientHeight = 385
   ClientWidth = 752
-  Color = clBtnFace
+  Color = 16513013
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -11
@@ -25,14 +25,17 @@ object FBalita: TFBalita
     Height = 65
     Align = alTop
     Caption = 'Posyandu Digital ABC'
+    Color = 15332095
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clWindowText
     Font.Height = -19
     Font.Name = 'Tahoma'
     Font.Style = [fsBold]
+    ParentBackground = False
     ParentFont = False
     TabOrder = 0
-    ExplicitWidth = 643
+    ExplicitLeft = 1
+    ExplicitTop = -5
   end
   object Panel2: TPanel
     Left = 0
@@ -41,8 +44,6 @@ object FBalita: TFBalita
     Height = 320
     Align = alClient
     TabOrder = 1
-    ExplicitWidth = 643
-    ExplicitHeight = 310
     object Panel3: TPanel
       Left = 1
       Top = 1
@@ -50,14 +51,15 @@ object FBalita: TFBalita
       Height = 41
       Align = alTop
       Caption = 'Daftar Balita'
+      Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWindowText
       Font.Height = -15
       Font.Name = 'Tahoma'
       Font.Style = [fsBold]
+      ParentBackground = False
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 641
     end
     object Panel4: TPanel
       Left = 1
@@ -65,8 +67,9 @@ object FBalita: TFBalita
       Width = 750
       Height = 47
       Align = alTop
+      Color = 15922424
+      ParentBackground = False
       TabOrder = 1
-      ExplicitWidth = 641
       object BbRefresh: TBitBtn
         AlignWithMargins = True
         Left = 162
@@ -98,7 +101,6 @@ object FBalita: TFBalita
         NumGlyphs = 2
         TabOrder = 0
         OnClick = BbRefreshClick
-        ExplicitTop = 8
       end
       object BbTambah: TBitBtn
         AlignWithMargins = True
@@ -113,8 +115,6 @@ object FBalita: TFBalita
         Caption = 'Tambah Balita'
         TabOrder = 1
         OnClick = BbTambahClick
-        ExplicitLeft = 542
-        ExplicitTop = 4
       end
       object Hapus: TBitBtn
         AlignWithMargins = True
@@ -129,7 +129,6 @@ object FBalita: TFBalita
         Caption = 'Hapus'
         TabOrder = 2
         OnClick = HapusClick
-        ExplicitLeft = 531
       end
       object BbEdit: TBitBtn
         AlignWithMargins = True
@@ -143,7 +142,6 @@ object FBalita: TFBalita
         Caption = 'Edit'
         TabOrder = 3
         OnClick = BbEditClick
-        ExplicitLeft = 472
       end
       object BitBtn1: TBitBtn
         AlignWithMargins = True
@@ -172,8 +170,6 @@ object FBalita: TFBalita
         Caption = 'Detail'
         TabOrder = 5
         OnClick = BbDetailClick
-        ExplicitLeft = 542
-        ExplicitTop = 4
       end
     end
     object DBGrid1: TDBGrid
@@ -239,9 +235,9 @@ object FBalita: TFBalita
       Width = 750
       Height = 40
       Align = alTop
+      Color = clWhite
+      ParentBackground = False
       TabOrder = 3
-      ExplicitLeft = 2
-      ExplicitTop = 91
       object Label1: TLabel
         AlignWithMargins = True
         Left = 11
@@ -266,7 +262,7 @@ object FBalita: TFBalita
         Margins.Bottom = 7
         Align = alLeft
         TabOrder = 0
-        ExplicitTop = 6
+        ExplicitHeight = 21
       end
       object BbCari: TBitBtn
         AlignWithMargins = True

@@ -24,6 +24,7 @@ type
     QPerempuan: TFDQuery;
     QTidakStunting: TFDQuery;
     QChartStunting: TFDQuery;
+    QLogin: TFDQuery;
   private
     { Private declarations }
   public

@@ -8,16 +8,19 @@ uses
   UBalitaForm in 'UBalitaForm.pas' {FBalitaForm},
   UBalitaDetail in 'UBalitaDetail.pas' {FBalitaDetail},
   UBalitaUkur in 'UBalitaUkur.pas' {FBalitaUkur},
-  ULaporan in 'ULaporan.pas' {FLaporan};
+  ULaporan in 'ULaporan.pas' {FLaporan},
+  ULogin in 'ULogin.pas' {FLogin},
+  USession in 'USession.pas';
 
 {$R *.res}
 
 begin
   Application.Initialize;
   Application.MainFormOnTaskbar := True;
+
+  Application.CreateForm(TDM, DM);
   Application.CreateForm(TFMainMenu, FMainMenu);
   Application.CreateForm(TFBalita, FBalita);
-  Application.CreateForm(TDM, DM);
   Application.CreateForm(TFBalitaForm, FBalitaForm);
   Application.CreateForm(TFBalitaDetail, FBalitaDetail);
   Application.CreateForm(TFBalitaUkur, FBalitaUkur);

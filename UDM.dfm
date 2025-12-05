@@ -240,4 +240,9 @@ object DM: TDM
         ParamType = ptInput
       end>
   end
+  object QLogin: TFDQuery
+    Connection = FDConnection
+    Left = 272
+    Top = 88
+  end
 end
