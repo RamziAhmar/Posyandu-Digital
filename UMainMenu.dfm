@@ -87,6 +87,7 @@ object FMainMenu: TFMainMenu
       Font.Style = [fsBold]
       ParentFont = False
       ParentBiDiMode = False
+      OnClick = SbUserClick
     end
     object Image1: TImage
       Left = 112

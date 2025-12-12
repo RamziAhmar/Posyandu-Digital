@@ -25,6 +25,8 @@ type
     QTidakStunting: TFDQuery;
     QChartStunting: TFDQuery;
     QLogin: TFDQuery;
+    QUser: TFDQuery;
+    QUserAction: TFDQuery;
   private
     { Private declarations }
   public

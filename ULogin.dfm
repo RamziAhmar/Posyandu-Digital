@@ -3,8 +3,8 @@ object FLogin: TFLogin
   Top = 0
   BorderIcons = [biSystemMenu, biMinimize]
   Caption = 'Login Page'
-  ClientHeight = 479
-  ClientWidth = 529
+  ClientHeight = 452
+  ClientWidth = 437
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -16,7 +16,7 @@ object FLogin: TFLogin
   PixelsPerInch = 96
   TextHeight = 13
   object Panel1: TPanel
-    Left = 72
+    Left = 24
     Top = 40
     Width = 385
     Height = 377
@@ -1300,25 +1300,11 @@ object FLogin: TFLogin
       Font.Style = []
       ParentFont = False
     end
-    object SpeedButton1: TSpeedButton
-      Left = 72
-      Top = 240
-      Width = 241
-      Height = 33
-      Caption = 'Masuk'
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clWindowText
-      Font.Height = -11
-      Font.Name = 'Tahoma'
-      Font.Style = [fsBold]
-      ParentFont = False
-      OnClick = SpeedButton1Click
-    end
     object LeUsername: TLabeledEdit
       Left = 72
-      Top = 144
+      Top = 152
       Width = 241
-      Height = 25
+      Height = 21
       EditLabel.Width = 58
       EditLabel.Height = 13
       EditLabel.BiDiMode = bdLeftToRight
@@ -1331,12 +1317,13 @@ object FLogin: TFLogin
       EditLabel.ParentBiDiMode = False
       EditLabel.ParentFont = False
       TabOrder = 0
+      TextHint = 'Masukkan Username'
     end
     object LePassword: TLabeledEdit
       Left = 72
-      Top = 192
+      Top = 200
       Width = 241
-      Height = 25
+      Height = 21
       EditLabel.Width = 54
       EditLabel.Height = 13
       EditLabel.BiDiMode = bdLeftToRight
@@ -1348,7 +1335,9 @@ object FLogin: TFLogin
       EditLabel.Font.Style = [fsBold]
       EditLabel.ParentBiDiMode = False
       EditLabel.ParentFont = False
+      PasswordChar = '*'
       TabOrder = 1
+      TextHint = 'Masukkan Password'
     end
     object BitBtn1: TBitBtn
       Left = 72
@@ -1366,6 +1355,21 @@ object FLogin: TFLogin
       ParentFont = False
       TabOrder = 2
       OnClick = BitBtn1Click
+    end
+    object BitBtn2: TBitBtn
+      Left = 72
+      Top = 239
+      Width = 241
+      Height = 35
+      Caption = 'Masuk'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 3
+      OnClick = BitBtn2Click
     end
   end
 end

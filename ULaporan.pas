@@ -103,12 +103,13 @@ begin
       DM.QLakiLaki.Open;
 
       DM.QPerempuan.Close;
-      DM.QPerempuan.ParamByName('awal').AsDate := Now;
+      DM.QPerempuan.ParamByName('awal').AsDate := StartOfTheMonth(Now);
       DM.QPerempuan.ParamByName('akhir').AsDate := Now;
       DM.QPerempuan.Open;
     end;
 
-
+  DM.QLapBalitaTotal.Close;
+  DM.QLapBalitaTotal.Open;
   FrLaporan.Variables['Periode'] := QuotedStr(Periode);
   FrLaporan.ShowReport;
 end;

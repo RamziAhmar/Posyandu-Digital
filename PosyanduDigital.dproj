@@ -126,6 +126,14 @@
             <Form>FLogin</Form>
         </DCCReference>
         <DCCReference Include="USession.pas"/>
+        <DCCReference Include="UUser.pas">
+            <Form>FUser</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="UUserForm.pas">
+            <Form>FUserForm</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
         <None Include="PosyanduDigital.dpr"/>
         <BuildConfiguration Include="Release">
             <Key>Cfg_2</Key>

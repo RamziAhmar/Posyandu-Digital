@@ -20,6 +20,7 @@ type
     procedure SbBalitaClick(Sender: TObject);
     procedure SbLaporanClick(Sender: TObject);
     procedure FormCreate(Sender: TObject);
+    procedure SbUserClick(Sender: TObject);
   private
     { Private declarations }
   public
@@ -33,7 +34,7 @@ implementation
 
 {$R *.dfm}
 
-uses UBalita, ULaporan, USession, ULogin;
+uses UBalita, ULaporan, USession, ULogin, UUser;
 
 procedure TFMainMenu.BbKeluarClick(Sender: TObject);
 begin
@@ -71,6 +72,11 @@ end;
 procedure TFMainMenu.SbLaporanClick(Sender: TObject);
 begin
   FLaporan.ShowModal;
+end;
+
+procedure TFMainMenu.SbUserClick(Sender: TObject);
+begin
+  FUser.ShowModal;
 end;
 
 end.

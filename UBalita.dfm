@@ -34,8 +34,6 @@ object FBalita: TFBalita
     ParentBackground = False
     ParentFont = False
     TabOrder = 0
-    ExplicitLeft = 1
-    ExplicitTop = -5
   end
   object Panel2: TPanel
     Left = 0
@@ -101,6 +99,7 @@ object FBalita: TFBalita
         NumGlyphs = 2
         TabOrder = 0
         OnClick = BbRefreshClick
+        ExplicitTop = 8
       end
       object BbTambah: TBitBtn
         AlignWithMargins = True

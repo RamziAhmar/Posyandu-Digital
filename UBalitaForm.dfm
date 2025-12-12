@@ -26,7 +26,7 @@ object FBalitaForm: TFBalitaForm
   object Label2: TLabel
     Left = 126
     Top = 91
-    Width = 12
+    Width = 4
     Height = 13
     Caption = ':'
   end
@@ -79,7 +79,6 @@ object FBalitaForm: TFBalitaForm
     Font.Style = [fsBold]
     ParentFont = False
     TabOrder = 1
-    ExplicitWidth = 447
   end
   object DpTanggalLahir: TDatePicker
     Left = 144

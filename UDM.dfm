@@ -245,4 +245,18 @@ object DM: TDM
     Left = 272
     Top = 88
   end
+  object QUser: TFDQuery
+    Active = True
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT id, nama, username, role'
+      'FROM users')
+    Left = 320
+    Top = 160
+  end
+  object QUserAction: TFDQuery
+    Connection = FDConnection
+    Left = 264
+    Top = 168
+  end
 end

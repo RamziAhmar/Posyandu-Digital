@@ -10,7 +10,9 @@ uses
   UBalitaUkur in 'UBalitaUkur.pas' {FBalitaUkur},
   ULaporan in 'ULaporan.pas' {FLaporan},
   ULogin in 'ULogin.pas' {FLogin},
-  USession in 'USession.pas';
+  USession in 'USession.pas',
+  UUser in 'UUser.pas' {FUser},
+  UUserForm in 'UUserForm.pas' {FUserForm};
 
 {$R *.res}
 
@@ -25,5 +27,7 @@ begin
   Application.CreateForm(TFBalitaDetail, FBalitaDetail);
   Application.CreateForm(TFBalitaUkur, FBalitaUkur);
   Application.CreateForm(TFLaporan, FLaporan);
+  Application.CreateForm(TFUser, FUser);
+  Application.CreateForm(TFUserForm, FUserForm);
   Application.Run;
 end.

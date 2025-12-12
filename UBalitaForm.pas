@@ -60,7 +60,6 @@ begin
     jenisKelamin := 'P';
   namaIbu := EdNamaIbu.Text;
   idBalita := DM.QBalita.FieldByName('id_balita').AsInteger;
-
   try
     DM.QBalitaAction.SQL.Clear;
     DM.QBalitaAction.SQL.Text := 'UPDATE balita SET nama = :nama, tanggal_lahir = :tanggal_lahir, jenis_kelamin = :jenis_kelamin, nama_ibu = :nama_ibu, updated_at = :updated_at WHERE id_balita = :id_balita';
