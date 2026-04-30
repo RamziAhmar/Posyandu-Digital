@@ -204,6 +204,7 @@ object FUser: TFUser
     Height = 222
     Align = alClient
     DataSource = DSUser
+    Options = [dgTitles, dgColumnResize, dgColLines, dgRowLines, dgTabs, dgRowSelect, dgConfirmDelete, dgCancelOnExit, dgTitleClick, dgTitleHotTrack]
     ReadOnly = True
     TabOrder = 4
     TitleFont.Charset = DEFAULT_CHARSET

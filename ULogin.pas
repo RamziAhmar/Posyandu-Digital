@@ -16,7 +16,6 @@ type
     LePassword: TLabeledEdit;
     BitBtn1: TBitBtn;
     BitBtn2: TBitBtn;
-    procedure SpeedButton1Click(Sender: TObject);
     procedure BitBtn1Click(Sender: TObject);
     procedure BitBtn2Click(Sender: TObject);
   private
@@ -40,30 +39,6 @@ begin
 end;
 
 procedure TFLogin.BitBtn2Click(Sender: TObject);
-begin
-DM.QLogin.Close;
-  DM.QLogin.SQL.Text :=
-    'SELECT id, username, role '+
-    'FROM users WHERE username = :u AND password = :p';
-
-  DM.QLogin.ParamByName('u').AsString := LeUsername.Text;
-  DM.QLogin.ParamByName('p').AsString := THashMD5.GetHashString(LePassword.Text);
-  DM.QLogin.Open;
-
-  if not DM.QLogin.Eof then
-  begin
-    Session.LoggedIn := True;
-    Session.IdUser := DM.QLogin.FieldByName('id').AsInteger;
-    Session.Username := DM.QLogin.FieldByName('username').AsString;
-    Session.Role := DM.QLogin.FieldByName('role').AsString;
-
-    ModalResult := mrOk;
-  end
-  else
-    MessageDlg('Username atau password salah.', mtError, [mbOK], 0);
-end;
-
-procedure TFLogin.SpeedButton1Click(Sender: TObject);
 begin
 DM.QLogin.Close;
   DM.QLogin.SQL.Text :=

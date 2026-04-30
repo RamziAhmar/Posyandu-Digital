@@ -27,6 +27,7 @@ type
     QLogin: TFDQuery;
     QUser: TFDQuery;
     QUserAction: TFDQuery;
+    FDLapPengunjung: TFDQuery;
   private
     { Private declarations }
   public

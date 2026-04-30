@@ -26,6 +26,7 @@ type
     FrDsLakiLaki: TfrxDBDataset;
     FrDsPerempuan: TfrxDBDataset;
     FrDSChartStunting: TfrxDBDataset;
+    FrDSListPengunjung: TfrxDBDataset;
     procedure CbBulanIniClick(Sender: TObject);
     procedure BbOkClick(Sender: TObject);
   private

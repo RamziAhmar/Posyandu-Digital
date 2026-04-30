@@ -259,4 +259,24 @@ object DM: TDM
     Left = 264
     Top = 168
   end
+  object FDLapPengunjung: TFDQuery
+    Connection = FDConnection
+    SQL.Strings = (
+      'SELECT'
+      '    p.id_ukur,'
+      '    b.nama AS nama_balita,'
+      '    u.nama AS nama_user,'
+      '    p.tanggal_ukur,'
+      '    p.umur_bulan,'
+      '    p.bb_kg,'
+      '    p.tb_cm,'
+      '    p.lila_cm,'
+      '    p.status_stunting'
+      'FROM pengukuran p'
+      'LEFT JOIN balita b ON p.id_balita = b.id_balita'
+      'LEFT JOIN users u ON p.id_user = u.id'
+      'ORDER BY p.tanggal_ukur DESC;')
+    Left = 120
+    Top = 208
+  end
 end

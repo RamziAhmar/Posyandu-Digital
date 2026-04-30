@@ -1353,7 +1353,7 @@ object FLogin: TFLogin
       Kind = bkClose
       NumGlyphs = 2
       ParentFont = False
-      TabOrder = 2
+      TabOrder = 3
       OnClick = BitBtn1Click
     end
     object BitBtn2: TBitBtn
@@ -1362,13 +1362,14 @@ object FLogin: TFLogin
       Width = 241
       Height = 35
       Caption = 'Masuk'
+      Default = True
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWindowText
       Font.Height = -11
       Font.Name = 'Tahoma'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 3
+      TabOrder = 2
       OnClick = BitBtn2Click
     end
   end

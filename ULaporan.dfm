@@ -142,7 +142,7 @@ object FLaporan: TFLaporan
     PrintOptions.Printer = 'Default'
     PrintOptions.PrintOnSheet = 0
     ReportOptions.CreateDate = 45995.337847812500000000
-    ReportOptions.LastChange = 45995.694334409700000000
+    ReportOptions.LastChange = 46142.553335115740000000
     ScriptLanguage = 'PascalScript'
     ScriptText.Strings = (
       'begin'
@@ -174,6 +174,10 @@ object FLaporan: TFLaporan
       item
         DataSet = FrDSPengunjung
         DataSetName = 'LapPengunjung'
+      end
+      item
+        DataSet = FrDSListPengunjung
+        DataSetName = 'ListPengunjung'
       end
       item
         DataSet = FrDSTotalBalita
@@ -259,16 +263,22 @@ object FLaporan: TFLaporan
         object TotalBalitaTotalBalita: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 18.897650000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataField = 'COUNT(*)'
           DataSet = FrDSTotalBalita
           DataSetName = 'TotalBalita'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[TotalBalita."COUNT(*)"]')
+          ParentFont = False
         end
         object Memo3: TfrxMemoView
           AllowVectorExport = True
@@ -276,9 +286,15 @@ object FLaporan: TFLaporan
           Top = 18.897650000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Balita Terdaftar Hari ini')
+          ParentFont = False
         end
         object Memo4: TfrxMemoView
           AllowVectorExport = True
@@ -286,22 +302,34 @@ object FLaporan: TFLaporan
           Top = 49.133890000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Pengunjung periode ini')
+          ParentFont = False
         end
         object LapPengunjungLapPengunjung: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 49.133890000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataSet = FrDSPengunjung
           DataSetName = 'LapPengunjung'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[LapPengunjung."COUNT(*)"]  Balita diukur')
+          ParentFont = False
         end
         object Memo5: TfrxMemoView
           AllowVectorExport = True
@@ -309,9 +337,15 @@ object FLaporan: TFLaporan
           Top = 18.897650000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Dibuat Oleh : User 1')
+          ParentFont = False
         end
         object Memo6: TfrxMemoView
           AllowVectorExport = True
@@ -319,9 +353,15 @@ object FLaporan: TFLaporan
           Top = 79.370130000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Balita Stunting')
+          ParentFont = False
         end
         object Memo7: TfrxMemoView
           AllowVectorExport = True
@@ -329,35 +369,53 @@ object FLaporan: TFLaporan
           Top = 109.606370000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Balita Tidak Stunting')
+          ParentFont = False
         end
         object FrDsStuntingFrDsStunting: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 79.370130000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataSet = FrDSStunting
           DataSetName = 'FrDsStunting'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[FrDsStunting."COUNT(*)"]')
+          ParentFont = False
         end
         object FrDsTidakStuntingFrDsTidakStunting: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 109.606370000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataSet = FrDSTidakStunting
           DataSetName = 'FrDsTidakStunting'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[FrDsTidakStunting."COUNT(*)"]')
+          ParentFont = False
         end
         object Memo8: TfrxMemoView
           AllowVectorExport = True
@@ -365,22 +423,34 @@ object FLaporan: TFLaporan
           Top = 143.622140000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Laki-laki')
+          ParentFont = False
         end
         object FrDsLakiLakiFrDsLakiLaki: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 143.622140000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataSet = FrDsLakiLaki
           DataSetName = 'FrDsLakiLaki'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[FrDsLakiLaki."COUNT(*)"]')
+          ParentFont = False
         end
         object Memo9: TfrxMemoView
           AllowVectorExport = True
@@ -388,22 +458,375 @@ object FLaporan: TFLaporan
           Top = 177.637910000000000000
           Width = 154.960730000000000000
           Height = 18.897650000000000000
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             'Perempuan')
+          ParentFont = False
         end
         object FrDsPerempuanFrDsPerempuan: TfrxMemoView
           IndexTag = 1
           AllowVectorExport = True
-          Left = 211.653680000000000000
+          Left = 204.094620000000000000
           Top = 177.637910000000000000
           Width = 79.370130000000000000
           Height = 18.897650000000000000
           DataSet = FrDsPerempuan
           DataSetName = 'FrDsPerempuan'
-          Frame.Typ = []
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
           Memo.UTF8W = (
             '[FrDsPerempuan."COUNT(*)"]')
+          ParentFont = False
+        end
+      end
+      object MasterData2: TfrxMasterData
+        FillType = ftBrush
+        Frame.Typ = []
+        Height = 18.897637795275600000
+        Top = 449.764070000000000000
+        Width = 740.409927000000000000
+        DataSet = FrDSListPengunjung
+        DataSetName = 'ListPengunjung'
+        RowCount = 0
+        object ListPengunjungid_ukur: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 3.779530000000000000
+          Width = 41.574830000000000000
+          Height = 18.897650000000000000
+          DataField = 'id_ukur'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."id_ukur"]')
+          ParentFont = False
+        end
+        object ListPengunjungnama_balita: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 45.354360000000000000
+          Width = 124.724490000000000000
+          Height = 18.897650000000000000
+          DataField = 'nama_balita'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."nama_balita"]')
+          ParentFont = False
+        end
+        object ListPengunjungnama_user: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 170.078850000000000000
+          Width = 75.590600000000000000
+          Height = 18.897650000000000000
+          DataField = 'nama_user'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."nama_user"]')
+          ParentFont = False
+        end
+        object ListPengunjungtanggal_ukur: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 245.669450000000000000
+          Width = 120.944960000000000000
+          Height = 18.897650000000000000
+          DataField = 'tanggal_ukur'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."tanggal_ukur"]')
+          ParentFont = False
+        end
+        object ListPengunjungumur_bulan: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 366.614410000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataField = 'umur_bulan'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."umur_bulan"]')
+          ParentFont = False
+        end
+        object ListPengunjungbb_kg: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 445.984540000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataField = 'bb_kg'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."bb_kg"]')
+          ParentFont = False
+        end
+        object ListPengunjungtb_cm: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 525.354670000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataField = 'tb_cm'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."tb_cm"]')
+          ParentFont = False
+        end
+        object ListPengunjunglila_cm: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 604.724800000000000000
+          Width = 52.913420000000000000
+          Height = 18.897650000000000000
+          DataField = 'lila_cm'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."lila_cm"]')
+          ParentFont = False
+        end
+        object ListPengunjungstatus_stunting: TfrxMemoView
+          IndexTag = 1
+          AllowVectorExport = True
+          Left = 657.638220000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          DataField = 'status_stunting'
+          DataSet = FrDSListPengunjung
+          DataSetName = 'ListPengunjung'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+          Memo.UTF8W = (
+            '[ListPengunjung."status_stunting"]')
+          ParentFont = False
+        end
+      end
+      object Header2: TfrxHeader
+        FillType = ftBrush
+        Frame.Typ = []
+        Height = 30.236240000000000000
+        Top = 396.850650000000000000
+        Width = 740.409927000000000000
+        object SysMemo1: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 3.779530000000000000
+          Top = 7.559060000000000000
+          Width = 41.574830000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'No')
+          ParentFont = False
+        end
+        object SysMemo2: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 45.354360000000000000
+          Top = 7.559060000000000000
+          Width = 124.724490000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Nama Balita')
+          ParentFont = False
+        end
+        object SysMemo3: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 170.078850000000000000
+          Top = 7.559060000000000000
+          Width = 75.590600000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Dibuat Oleh')
+          ParentFont = False
+        end
+        object SysMemo4: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 245.669450000000000000
+          Top = 7.559060000000000000
+          Width = 120.944960000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Tanggal Ukur')
+          ParentFont = False
+        end
+        object SysMemo5: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 366.614410000000000000
+          Top = 7.559060000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Umur')
+          ParentFont = False
+        end
+        object SysMemo6: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 445.984540000000000000
+          Top = 7.559060000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'BB')
+          ParentFont = False
+        end
+        object SysMemo7: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 525.354670000000000000
+          Top = 7.559060000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'TB')
+          ParentFont = False
+        end
+        object SysMemo8: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 604.724800000000000000
+          Top = 7.559060000000000000
+          Width = 52.913420000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'LILA')
+          ParentFont = False
+        end
+        object SysMemo9: TfrxSysMemoView
+          AllowVectorExport = True
+          Left = 657.638220000000000000
+          Top = 7.559060000000000000
+          Width = 79.370130000000000000
+          Height = 18.897650000000000000
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          Frame.Typ = [ftBottom]
+          HAlign = haCenter
+          Memo.UTF8W = (
+            'Stunting')
+          ParentFont = False
         end
       end
     end
@@ -463,5 +886,13 @@ object FLaporan: TFLaporan
     BCDToCurrency = False
     Left = 32
     Top = 184
+  end
+  object FrDSListPengunjung: TfrxDBDataset
+    UserName = 'ListPengunjung'
+    CloseDataSource = False
+    DataSet = DM.FDLapPengunjung
+    BCDToCurrency = False
+    Left = 104
+    Top = 272
   end
 end
